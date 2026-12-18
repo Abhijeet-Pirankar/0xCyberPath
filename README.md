@@ -1,6 +1,6 @@
 # 0xCyberPath
 
-My cybersecurity learning journey.
+<b>My cybersecurity learning journey.</b>
 
 - CSE student, graduating 2029 (India)
 - Focus: Linux, networking, cloud security fundamentals
