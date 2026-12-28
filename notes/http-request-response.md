@@ -2,6 +2,7 @@
 
 ## HTTP Request
 Example:
+<br>
 GET /filter?category=Gifts HTTP/2<br>
 Host: example.com<br>
 Cookie: TrackingId=abc123; session=xyz<br>
@@ -17,6 +18,7 @@ Parts:
 
 ## HTTP Response
 Example:
+<br>
 HTTP/2 200 OK<br>
 Content-Type: text/html; charset=utf-8<br>
 Set-Cookie: session=abc123; Secure; HttpOnly<br>
