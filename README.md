@@ -13,6 +13,6 @@
 ## Writeups
 - Guided Pentest notes
 
-├── scripts/
-│   -├── port_scanner.py<br>
-│   -└── http_header_analyzer.py
+├── scripts/<br>
+│   ├── port_scanner.py<br>
+│   └── http_header_analyzer.py
