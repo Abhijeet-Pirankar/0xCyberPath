@@ -16,3 +16,6 @@
 ├── scripts/<br>
 │   ├── port_scanner.py<br>
 │   └── http_header_analyzer.py
+
+## License
+MIT — free to learn from and reuse with credit.
