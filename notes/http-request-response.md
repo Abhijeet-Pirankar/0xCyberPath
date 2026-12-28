@@ -2,10 +2,10 @@
 
 ## HTTP Request
 Example:
-GET /filter?category=Gifts HTTP/2
-Host: example.com
-Cookie: TrackingId=abc123; session=xyz
-User-Agent: Mozilla/5.0
+GET /filter?category=Gifts HTTP/2<br>
+Host: example.com<br>
+Cookie: TrackingId=abc123; session=xyz<br>
+User-Agent: Mozilla/5.0<br>
 Accept: text/html
 
 Parts:
@@ -17,9 +17,9 @@ Parts:
 
 ## HTTP Response
 Example:
-HTTP/2 200 OK
-Content-Type: text/html; charset=utf-8
-Set-Cookie: session=abc123; Secure; HttpOnly
+HTTP/2 200 OK<br>
+Content-Type: text/html; charset=utf-8<br>
+Set-Cookie: session=abc123; Secure; HttpOnly<br>
 Content-Length: 4192
 
 Parts:
