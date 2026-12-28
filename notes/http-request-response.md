@@ -10,7 +10,7 @@ Cookie: TrackingId=abc123; session=xyz
 User-Agent: Mozilla/5.0
 Accept: text/html
 
-Parts:
+##Parts:
 
     Method: GET (fetch), POST (submit data)
 
@@ -23,7 +23,7 @@ Parts:
     Body (POST only): username=admin&password=test
 
 
-    HTTP Response
+##HTTP Response
 
 What the server sends back.
 http
