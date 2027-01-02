@@ -37,6 +37,7 @@
 │   ├── aws-cli-lab.md
 │   ├── cloudwatch-logs-basics.md
 │   └── detection-lab.md
+│   └── pwnedlabs-aws-account-id-s3.md
 ├── tryhackme/
 │   ├── what-is-networking.md
 │   ├── http-in-detail.md
