@@ -52,6 +52,7 @@
 │   ├── cloud-security-pitfalls-writeup.md
 │   ├── intro-to-siem-writeup.md
 │   └── simple-ctf-writeup.md
+│   └── brooklyn-nine-nine-writeup.md
 ├── scripts/
 │   ├── port_scanner.py
 │   ├── http_request_response.py
